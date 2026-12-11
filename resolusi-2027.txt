@@ -1,3 +1,5 @@
 Aqeel resolusi
 - konsisten untuk belajar data analyst
 - konsisten untuk belajar seputar ilmu perpustakaan
+- belajar sql
+- belajar menggunakan slims
